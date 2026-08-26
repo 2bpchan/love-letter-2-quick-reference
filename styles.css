@@ -308,7 +308,8 @@ header.top p {
 
 .cheat-card .qty {
   flex: none;
-  font-size: 0.75rem;
+  font-size: 1.125rem;
+  font-weight: 700;
   color: var(--ink-soft);
   background: var(--beige-panel-dark);
   border: 1px solid var(--border);

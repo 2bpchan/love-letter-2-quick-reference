@@ -56,4 +56,4 @@ const CARDS = [
     desc: 'If you draw this card you are eliminated immediately.' },
 ];
 
-const VALUE_ORDER = [1, 2, 3, 4, 5, 6, 7, 8, 0, 'X'];
+const VALUE_ORDER = [0, 1, 2, 3, 4, 5, 6, 7, 8, 'X'];

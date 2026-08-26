@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Love Letter Deck Builder</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- PICKER VIEW -->
+  <section id="picker-view" class="view active">
+    <header class="top">
+      <h1>&#9829; Love Letter</h1>
+      <p>Tap the cards you're using in this game.</p>
+    </header>
+
+    <div class="toolbar">
+      <button id="select-all">Select all</button>
+      <button id="clear-all">Clear all</button>
+    </div>
+
+    <div id="groups"></div>
+
+    <div class="sticky-bar">
+      <div class="summary" id="summary">0 cards selected</div>
+      <button class="btn-primary" id="go-cheatsheet">View Cheatsheet</button>
+    </div>
+  </section>
+
+  <!-- CHEATSHEET VIEW -->
+  <section id="cheatsheet-view" class="view">
+    <div class="cheat-header">
+      <div class="total-count">
+        <strong id="cheat-total">0</strong>
+        cards in deck
+      </div>
+      <button class="back-btn" id="back-to-picker">&larr; Edit selection</button>
+    </div>
+
+    <div id="cheat-list" class="cheat-list"></div>
+  </section>
+
+  <script src="assets/cards.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
